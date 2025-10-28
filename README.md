@@ -20,9 +20,9 @@ This project analyzes Yelp reviews and Census data to uncover the factors that m
 
 * Key Drivers of High Ratings: Bars emphasizing service, ambiance, and culinary identity (“sushi,” “vegan,” “quality,” “friendly”) consistently outperformed concept-heavy venues like rooftop or tech-based bars.
 
-* Topic Modeling Findings: Popularity does not always equal quality — highly mentioned topics like “cheesesteak” had only average ratings, while niche experiences with distinctive ambiance received higher satisfaction.
+* Topic Modeling Findings: Popularity does not always equal quality. Highly mentioned topics like “cheesesteak” had only average ratings, while niche experiences with distinctive ambiance received higher satisfaction.
 
-* Geospatial Insights: Identified “opportunity zones” — Philadelphia neighborhoods with high average ratings (4.2+) but low bar density (<4 bars), signaling prime areas for new ventures.
+* Geospatial Insights: Identified “opportunity zones” in Philadelphia neighborhoods with high average ratings (4.2+) but low bar density (<4 bars), signaling prime areas for new ventures.
 
 * Feature Correlations: Bars with Wi-Fi and outdoor seating had higher average ratings, while those lacking these amenities often underperformed.
 
